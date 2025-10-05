@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IB Physics — Gravity Lab</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" defer src="main.js"></script>
+  </head>
+  <body>
+    <header class="container">
+      <h1>IB Physics — Gravity Lab</h1>
+      <button id="themeToggle" class="btn">Dark Mode</button>
+    </header>
+
+    <main class="container card">
+      <p><strong>Formula:</strong> F = G m₁ m₂ / r²</p>
+
+      <div class="controls">
+        <label>m₁ (kg)
+          <input id="m1" type="number" value="5.97e24" step="1e22">
+        </label>
+        <label>m₂ (kg)
+          <input id="m2" type="number" value="70" step="1">
+        </label>
+        <label>r (m)
+          <input id="r" type="number" value="6.371e6" step="1e5">
+        </label>
+      </div>
+
+      <p class="output">Gravitational Force: <span id="force">…</span> N</p>
+
+      <details>
+        <summary>Common mistakes</summary>
+        <ul>
+          <li>Forgetting the <code>1/r²</code>.</li>
+          <li>Mixing units (keep SI).</li>
+          <li>Rounding too early—format at the end.</li>
+        </ul>
+      </details>
+    </main>
+
+    <footer class="container small">
+      Built with vanilla HTML/CSS/JS. Perfect base before frameworks.
+    </footer>
+  </body>
+</html>
